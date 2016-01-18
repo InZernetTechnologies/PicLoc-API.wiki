@@ -4,7 +4,7 @@
 
 `password: "yourPassword" //'yourPassword' can either be the password or a valid token`
 
-`device_id: "aaaaabbbbbcccccdddddeeeeeeffffff" // 32 bit device identifier to lock the account to the device`
+`device_id: "aaaaabbbbbcccccdddddeeeeeeffffff" // 32 bit device identifier (excluding 'did_') to lock the account to the device`
 
 
 ### Response
@@ -16,8 +16,8 @@
             [0] => Array
                 (
                     [id] => 1
-                    [id_from] => 1
-                    [id_to] => 1
+                    [user_from] => 1
+                    [user_to] => 1
                     [time] => 10
                     [sent] => 1051050315
                     [type] => image
@@ -26,33 +26,12 @@
             [1] => Array
                 (
                     [id] => 2
-                    [id_from] => 2
-                    [id_to] => 1
+                    [user_from] => 2
+                    [user_to] => 1
                     [time] => 3
                     [sent] => 1051050315
                     [type] => image
                 )
-
-            [2] => Array
-                (
-                    [id] => 3
-                    [id_from] => 4
-                    [id_to] => 1
-                    [time] => 3
-                    [sent] => 1051050315
-                    [type] => image
-                )
-
-            [3] => Array
-                (
-                    [id] => 4
-                    [id_from] => 1
-                    [id_to] => 1
-                    [time] => 10
-                    [sent] => 1051050315
-                    [type] => image
-                )
-
         )
 
     )
@@ -99,12 +78,12 @@
 
     id: the id of the snap which is then used to get the snap
 
-    id_from: the id of the user who sent the snap
+    user_from: the id of the user who sent the snap
 
-    id_to: id to the user (whoever is logging in)
+    user_to: id to the user (whoever is logging in)
 
     time: how long the snap will last
 
-    sent: UNIX timestamp when the snap was sent
+    sent: UNIX timestamp when the snap was sent to the server
 
-    type: image/media
+    type: image/media (image = .jpg | media = .mp4)
