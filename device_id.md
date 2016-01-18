@@ -17,7 +17,7 @@ Response:
 
 Other Notes:
 
-In the headers for requesting add:
+In the headers for requesting add (Will be mandatory in APIv1.1):
 
     device: "(Windows/iOS/Android)/(Application)/(Application Version)/(Device identifier)" Example: Windows/PicLoc/1.0.0/MY DEVICE ID -- NOT device_id
 
