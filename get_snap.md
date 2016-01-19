@@ -18,7 +18,7 @@ Non-successful response:
 Error Codes:
 
     pNU: No username in POST
-    pNO: No password in POST
+    pNP: No password in POST
     pNSID: No snap_id in POST
     pNDID: No device_id in POST
     pSNR: Snap not readable or does not exist on the server
