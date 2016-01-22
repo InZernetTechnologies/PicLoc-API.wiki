@@ -8,6 +8,8 @@
 
     function is the function you wish to perform
 
+Responses are usually on JSON.
+
 ### API version lifecycles
 
 **Major releases are supported longer than minor versions.**
