@@ -2,7 +2,7 @@
 
 ### How to use the API:
 
-* Make a POST request to https://picloc.inzernettechnologies.com/<API_VER>/<function>
+* Make a POST request to https://picloc.inzernettechnologies.com/API_VER/function
 
     API_VER is the API version you want to access. Older API versions will slowly be migrated out
 
