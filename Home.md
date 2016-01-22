@@ -1,21 +1,37 @@
 ##Welcome to the PicLoc-API wiki!##
 
-### Understanding the API
+### How to use the API:
 
-* All requests are made to the base URL: https://picloc.inzernettechnologies.com/
+* Make a POST request to https://picloc.inzernettechnologies.com/<API_VER>/<function>
 
-* (Example to login: https://picloc.inzernettechnologies.com/login.php)
+    API_VER is the API version you want to access. Older API versions will slowly be migrated out
 
-* All requests are over HTTPS (HTTP will automatically get redirected but could cause being banned)
+    function is the function you wish to perform
 
-* You should only request (1) device_id per device, requesting anymore will get you banned
+### API version lifecycles
 
-* Upon successful login the first time, you get a token which can be replaced for the password
+**Major releases are supported longer than minor versions.**
 
-* All responses are received as JSON
+    1.00
 
-* This API is public, but should not be excessively used or it might be marked as private.
+        status: obsolete
+
+        EOL: January 22, 2016
+
+    1.01
+
+        status: active
+
+        EOL: February 25, 2016
+
+### FAQ
+
+    Q: What is a device_id?
+
+    A: A device_id is essentially a third password that the application you are logging in is supposed to keep **very** secret. If someone knows your username and password, they won't be able to login as they won't have the device_id. It is also used for account recovery on devices.
 
 
-### Pages
-[Logging in](https://github.com/craycraycoco/PicLoc-API/wiki/Logging-in)
+
+    Q: What is a token?
+
+    A: A token is what is generated on your account the first time you login. This is basically your super secret password that isn't your actual password and your token is random. The token is permantly on your account unless the application calls for a new one.
