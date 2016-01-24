@@ -23,6 +23,8 @@ Responses are usually on JSON.
 
         status: active
 
+        Release: January 21, 2016
+
         EOL: February 25, 2016
 
     1.02
