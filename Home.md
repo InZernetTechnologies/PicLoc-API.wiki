@@ -15,7 +15,7 @@ Responses are usually on JSON.
 **Major releases are supported longer than minor versions.**
 
     1.00
-        status: obsolete
+        status: EOL
 
         EOL: January 22, 2016
 
@@ -29,7 +29,7 @@ Responses are usually on JSON.
 
     1.02
 
-        status: public_server_testing_final
+        status: active
 
         Release: January 27, 2016
 
