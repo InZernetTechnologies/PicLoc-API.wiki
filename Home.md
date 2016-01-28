@@ -29,7 +29,7 @@ Responses are usually on JSON.
 
     1.02
 
-        status: public_server_testing
+        status: public_server_testing_final
 
         Release: January 27, 2016
 
