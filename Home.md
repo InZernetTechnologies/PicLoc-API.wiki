@@ -21,7 +21,7 @@ Responses are usually in JSON.
 
     1.01
 
-        status: active
+        status: active_possibly_insecure
 
         Release: January 21, 2016
 
@@ -29,11 +29,19 @@ Responses are usually in JSON.
 
     1.02
 
-        status: active
+        status: active_insecure
 
         Release: January 27, 2016
 
         EOL: February 3, 2016
+
+    1.03
+
+        status: in_development_internally
+
+        Release: Scheduled February 3, 2016
+
+        EOL: March 1, 2016
 
 ### FAQ
 
