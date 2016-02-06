@@ -21,27 +21,35 @@ Responses are usually in JSON.
 
     1.01
 
-        status: active_possibly_insecure
+        status: EOL
 
         Release: January 21, 2016
 
-        EOL: February 25, 2016
+        EOL: February 25, 2016 [Terminated early due to critical flaw]
 
     1.02
 
-        status: active_insecure
+        status: EOL
 
         Release: January 27, 2016
 
-        EOL: February 3, 2016
+        EOL: February 3, 2016 [Terminated early due to critical flaw]
 
     1.03
 
-        status: in_development_internally
+        status: active
 
-        Release: Scheduled February 3, 2016
+        Release: February 5, 2016 [Scheduled February 3, 2016]
 
-        EOL: March 1, 2016
+        EOL: April 1, 2016 [March 1, 2016]
+
+    1.04
+
+        status: not_currently_in_development
+
+        Release: None
+
+        EOL: None
 
 ### FAQ
 
