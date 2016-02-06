@@ -1,5 +1,9 @@
 ##Welcome to the PicLoc-API wiki!##
 
+## IMPORANT NOTIFICATIONS
+
+API Versions below 1.03 have a serious flaw in which snaps will be displayed to every user. All affected versions have been disabled and fixed in 1.03. Please update the endpoint accordingly.
+
 ### How to use the API:
 
 * Make a POST request to https://picloc.inzernettechnologies.com/API_VER/function/
