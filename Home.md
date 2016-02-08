@@ -8,9 +8,9 @@ API Versions below 1.03 have a serious flaw in which snaps will be displayed to 
 
 * Make a POST request to https://picloc.inzernettechnologies.com/API_VER/function/
 
-    API_VER is the API version you want to access. Older API versions will slowly be migrated out
+    * API_VER is the API version you want to access. Older API versions will slowly be migrated out
 
-    function is the function you wish to perform
+    * function is the function you wish to perform
 
 Responses are usually in JSON.
 
