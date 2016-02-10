@@ -49,7 +49,7 @@ Responses are usually in JSON.
 
     1.04
 
-        status: currently_in_development
+        status: in_development
 
         Release: None
 
