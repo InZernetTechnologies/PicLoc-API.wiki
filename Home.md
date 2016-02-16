@@ -51,7 +51,7 @@ Responses are usually in JSON.
 
         status: in_development_public
 
-        Release: None
+        Release: February 19, 2016
 
         EOL: None
 
