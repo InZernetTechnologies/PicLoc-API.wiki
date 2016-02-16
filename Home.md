@@ -18,11 +18,6 @@ Responses are usually in JSON.
 
 **Major releases are supported longer than minor versions.**
 
-    1.00
-        status: EOL
-
-        EOL: January 22, 2016
-
     1.01
 
         status: EOL
@@ -47,7 +42,7 @@ Responses are usually in JSON.
 
         EOL: April 1, 2016 [March 1, 2016]
 
-    1.04
+    1.10 [LTS]
 
         status: in_development_public
 
