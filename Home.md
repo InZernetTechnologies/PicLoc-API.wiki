@@ -24,7 +24,7 @@ Responses are usually in JSON.
 
         Release: January 21, 2016
 
-        EOL: February 25, 2016 [Terminated early due to critical flaw]
+        EOL: February 25, 2016
 
     1.02
 
@@ -32,23 +32,23 @@ Responses are usually in JSON.
 
         Release: January 27, 2016
 
-        EOL: February 3, 2016 [Terminated early due to critical flaw]
+        EOL: February 3, 2016
 
     1.03
 
         status: active
 
-        Release: February 5, 2016 [Scheduled February 3, 2016]
+        Release: February 5, 2016
 
-        EOL: April 1, 2016 [March 1, 2016]
+        EOL: March 1, 2016
 
     1.10 [LTS]
 
-        status: in_development_public
+        status: active
 
-        Release: February 19, 2016
+        Release: February 25, 2016
 
-        EOL: None
+        EOL: Scheduled December 25, 2016
 
 ### FAQ
 
