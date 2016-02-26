@@ -54,10 +54,14 @@ Responses are usually in JSON.
 
     Q: What is a device_id?
 
-    A: A device_id is essentially a third password that the application you are logging in is supposed to keep **very** secret. If someone knows your username and password, they won't be able to login as they won't have the device_id. It is also used for account recovery on devices.
+    A: A device_id is essentially a third authentication requirement [username/password/device_id] that the application you are logging in is supposed to keep VERY secret. If someone knows your username and password, they won't be able to login as they won't have the device_id. It is also used for account recovery on devices.
 
 
 
     Q: What is a token?
 
-    A: A token is what is generated on your account the first time you login. This is basically your super secret password that isn't your actual password and your token is random. The token is permantly on your account unless the application calls for a new one.
+    A: A token is what is generated on your account the first time you login. This is basically your super secret password that isn't your actual password and is random. The token is permantly on your account unless the application calls for a new one [See: new_token].
+
+    Q: I have a question that isn't on here
+
+    A: That's fine, e-mail crobinson@inzernettechnologies.com and you will have a response in about 10-12 hours.
